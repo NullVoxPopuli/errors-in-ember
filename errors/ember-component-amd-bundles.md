@@ -31,7 +31,7 @@ fixes:
       "ember-cli-htmlbars": "^7.0.0"
       "ember-cli-babel": "^8.1.0"
       "ember-auto-import": "^2.13.1"
-      "@embroider/compat": "^4.1.16"
+      "@embroider/compat": "^4.1.17"
       "@embroider/core": "^4.4.7"
     steps: |
       These are the first versions that read Ember's ES module template compiler. Upgrade the ones that you have.
