@@ -24,6 +24,12 @@ fixes:
     package: ember-concurrency
     version: "^5.3.1"
   - kind: upgrade-addon
+    when: "The old copy comes from `ember-tracked-storage-polyfill` 1.0.0, through `tracked-built-ins`"
+    package: tracked-built-ins
+    version: "^4.1.1"
+    steps: |
+      This version does not use the polyfill. If you can't upgrade, update `ember-tracked-storage-polyfill` to 1.0.1 in the lockfile.
+  - kind: upgrade-addon
     when: "The old copy comes from `ember-cli-flash`"
     package: ember-cli-flash
     version: "^7.0.0"
@@ -72,6 +78,7 @@ reproductions:
       pnpm add --save-dev ember-source@7.5.0 @embroider/vite@1.8.6 vite@8.4.6 ember-svg-jar@2.7.1
     run: pnpm vite build
 related:
+  - embroider-compat-too-old-for-ember-7
   - embroider-vite-prebuild-failed
   - ember-cli-cleanup-error
 ---
